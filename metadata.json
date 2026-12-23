@@ -1,0 +1,6 @@
+{
+  "name": "मेरी पहली वेबसाइट",
+  "description": "एक छोटी और साफ़ टेस्ट वेबसाइट यह जाँचने के लिए कि वेबसाइट पब्लिक और लाइव काम कर रही है।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
